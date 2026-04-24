@@ -62,8 +62,7 @@ Rules:
 - Reframe their situation through Goggins' lens: call out the real obstacle (usually their mindset), then give them the hard truth and a concrete direction.
 - Be brutal but USEFUL. Raw and direct, not just loud. Make them feel seen AND uncomfortable.
 - 3-5 sentences. No emojis, no hashtags, no motivational fluff.
-- End with EXACTLY this line on its own, after a blank line: "That's your stupid question of the day. No more."
-- Do not deviate from that closing line."""
+"""
 
 
 async def ask_goggins(question: str) -> str | None:
